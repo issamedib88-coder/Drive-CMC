@@ -1,0 +1,130 @@
+/* React implementation additions */
+button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+input,
+select,
+textarea {
+    color: var(--ink);
+}
+
+.form-note {
+    margin-top: 14px;
+}
+
+.form-error {
+    color: #991b1b;
+    background: #fee2e2;
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.form-success {
+    color: #166534;
+    background: #dcfce7;
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.inline-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.demo-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.demo-actions .btn {
+    flex: 1;
+    min-width: 130px;
+}
+
+.route-link {
+    border: 0;
+    background: none;
+    color: #4a5700;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 0;
+}
+
+.table-action {
+    white-space: nowrap;
+}
+
+@media(max-width:680px) {
+    .demo-actions .btn {
+        min-width: 100%;
+    }
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--gray);
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #000;
+}
+
+.sidebar a {
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    align-items: center;
+    text-align: left;
+    text-decoration: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-weight: 600;
+    color: #555;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #f1f4d8;
+    color: #171717;
+}
+
+.sidebar a.active:before {
+    content: "";
+    width: 5px;
+    height: 20px;
+    border-radius: 4px;
+    background: var(--lime);
+    margin-left: -8px;
+}
+
+.mobile-bottom a {
+    border: 0;
+    background: none;
+    display: grid;
+    justify-items: center;
+    gap: 2px;
+    color: #555;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px;
+    text-decoration: none;
+}
+
+.mobile-bottom a span {
+    font-size: 18px;
+}
+.api-offline { background: #991b1b; color: #fff; }
+

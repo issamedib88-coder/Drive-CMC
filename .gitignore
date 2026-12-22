@@ -1,0 +1,41 @@
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Laravel
+backend/vendor/
+backend/node_modules/
+backend/.env
+backend/.env.backup
+backend/.phpunit.result.cache
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+
+# SonarQube
+frontend/.scannerwork/
+
+# Laravel generated files
+backend/storage/framework/views/*
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/logs/*
+
+# Draw.io backups
+*.bkp
+.*.drawio.bkp
+
+# Logs
+*.log
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
